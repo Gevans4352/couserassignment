@@ -1,0 +1,8 @@
+2026-Nov-27-13:38:13 : Preliminaries complete. Initiating ETL process
+2026-Nov-27-13:38:16 : Data extraction complete. Initiating Transformation process
+2026-Nov-27-13:38:16 : Data transformation complete. Initiating Loading process
+2026-Nov-27-13:38:16 : Data saved to CSV file
+2026-Nov-27-13:38:16 : SQL Connection initiated
+2026-Nov-27-13:38:16 : Data loaded to Database as a table, Executing queries
+2026-Nov-27-13:38:16 : Process Complete
+2026-Nov-27-13:38:16 : Server Connection closed
